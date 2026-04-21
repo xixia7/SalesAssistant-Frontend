@@ -1,0 +1,19 @@
+{
+  "name": "AI销售沟通助手",
+  "appid": "",
+  "description": "房产中介微信话术生成",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    },
+    "usingComponents": true
+  },
+  "uniStatistics": {
+    "enable": false
+  },
+  "vueVersion": "3"
+}
